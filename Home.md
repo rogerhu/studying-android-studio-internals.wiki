@@ -10,6 +10,8 @@ Follow the Quickstart below to get started. Here are other topics that will be e
 * History
 * JetBrains Runtime (https://github.com/JetBrains/JetBrainsRuntime)
 * Sync Process
+   * Overview
+   * How to measure
 * How Unit tests are configured
 * Writing IntelliJ plugins
 * Kotlin frontend compiler
