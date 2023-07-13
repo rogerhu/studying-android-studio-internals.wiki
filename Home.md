@@ -88,3 +88,11 @@ org.gradle.jvmargs=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address
 2. `./gradlew --stop`
 
 3. `./gradlew help` to restart the daemon
+
+### IntelliJ Gradle Plugin
+
+```
+tasks.named('runIde') {
+ jvmArgs = ['-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5006']
+}
+```
