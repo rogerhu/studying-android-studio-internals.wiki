@@ -29,10 +29,10 @@ pushd intellij-community
 
 2. Match the version used in Android Studio (see https://plugins.jetbrains.com/docs/intellij/android-studio-releases-list.html):
 
-For instance, to checkout the Electric Eel version, you would use this command:
+For instance, to checkout the Giraffe version, you would use this command:
 
 ```bash
-git checkout idea/221.6008.13
+git checkout idea/223.8836.35
 ```
 
 3. To get the Android plugin, clone from this repo.
