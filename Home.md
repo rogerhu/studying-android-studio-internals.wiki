@@ -69,13 +69,15 @@ Because Android Studio is a Java process, you can setup config options to be to 
 
 You'll want to install a copy of IntelliJ to be able to attach to Android Studio.
 
-1. Go to `Run` -> `Edit Configurations...`
+1. Startup IntelliJ.
 
-2. Click on the `+` icon and `Add New Configuration`. Select `Remote JVM Debug`.
+2. Go to `Run` -> `Edit Configurations...`
 
-3. Specify the port number that you specified earlier (e.g. `5006`).
+3. Click on the `+` icon and `Add New Configuration`. Select `Remote JVM Debug`.
 
-4. Select the Run Configuration and Attach to the port!
+4. Specify the port number that you specified earlier (e.g. `5006`).
+
+5. Select the Run Configuration and Attach to the port!
 
 ### Attaching to the Gradle Daemon
 
