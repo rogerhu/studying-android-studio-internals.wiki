@@ -51,6 +51,8 @@ Because Android Studio is a Java process, you can setup config options to be to 
 
 1. Start Android Studio and go to `Help` -> `Edit Custom VM Options...`.
 
+<img width="362" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/99c4e162-9ea8-415c-8426-a06bad74479a">
+
 2. Add the following to the end of the `studio.vmoptions` file:
 
 ```java
