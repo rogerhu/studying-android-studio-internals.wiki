@@ -101,7 +101,7 @@ org.gradle.jvmargs=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address
 
 If you want to test different Android Studio versions, the best way to do it is to use the Intellij Gradle Plugin.
 
-1. Add this to your `build.gradle.kts` file:
+1. Add this to your `build.gradle.kts` file (see [source](https://github.com/rogerhu/intellij-gradle-plugin-demo/blob/master/build.gradle.kts#L3-L12)) as an example):
 
 ```gradle
 
