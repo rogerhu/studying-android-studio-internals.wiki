@@ -124,8 +124,14 @@ intellij {
 
 3. Set the runIde task to include the jvmArgs:
 
-```
+```groovy
 tasks.named('runIde') {
  jvmArgs = ['-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5006']
+}
+```
+
+```kotlin
+tasks.named<RunIdeTask>("runIde").configure {
+    jvmArgs = listOf("-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5006")
 }
 ```
