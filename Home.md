@@ -18,6 +18,10 @@ Follow the Quickstart below to get started. Here are other topics that will be e
 
 # Quickstart
 
+The easiest way to begin understanding
+
+
+
 ## Step 1: Grab the IntelliJ source code
 
 1. Clone the IntelliJ repository.
@@ -94,6 +98,31 @@ org.gradle.jvmargs=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address
 3. `./gradlew help` to restart the daemon
 
 ### IntelliJ Gradle Plugin
+
+If you want to test different Android Studio versions, the best way to do it is to use the Intellij Gradle Plugin.
+
+1. Add this to your `build.gradle.kts` file:
+
+```gradle
+
+plugins {
+    kotlin("jvm") version "1.7.0-Beta"
+    id("org.jetbrains.intellij") version "1.14.0"
+}
+
+intellij {
+    // See https://jb.gg/android-studio-releases-list.xml
+    version.set("2022.3.1.18") // Giraffe
+    type.set("AI")
+    downloadSources.set(true)
+}
+```
+
+2. Create a `runIde` task:
+
+<img width="1037" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/0a834457-f5e1-4de3-96b2-5b6ff72232cc">
+
+3. Set the runIde task to include the jvmArgs:
 
 ```
 tasks.named('runIde') {
