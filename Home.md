@@ -120,6 +120,8 @@ intellij {
 
 2. Create a `runIde` task:
 
+<img width="796" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/c9aa8dfd-2819-4794-ab5b-4fa621a4591d">
+
 <img width="1037" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/0a834457-f5e1-4de3-96b2-5b6ff72232cc">
 
 3. Set the runIde task to include the jvmArgs:
