@@ -18,9 +18,7 @@ Follow the Quickstart below to get started. Here are other topics that will be e
 
 # Quickstart
 
-The easiest way to begin understanding
-
-
+The easiest way to get started is to use the open source versions of the Android plugin and IntelliJ Community Edition maintained by JetBrains. 
 
 ## Step 1: Grab the IntelliJ source code
 
@@ -44,10 +42,6 @@ git checkout idea/223.8836.35
 ```
 git clone git://git.jetbrains.org/idea/android.git android
 ```
-
-NOTE: this Android plugin lags behind Google's main repository stored at https://android.googlesource.com/platform/tools/adt/idea/.
-The work is a little bit involved to get this work. Ssee https://github.com/rogerhu/android-studio-builder/tree/rogerh/darwin-ee for
-instructions about how to get this plugin working in IntelliJ.
 
 ## Step 2: Setup Android Studio
 
@@ -96,6 +90,12 @@ org.gradle.jvmargs=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address
 2. `./gradlew --stop`
 
 3. `./gradlew help` to restart the daemon
+
+### Using the Android plugin from Google (optional)
+
+You can also download the Android plugin maintained by Google, which is a separate fork and requires a few more advanced steps that includes downloading multiple repos and invoking Bazel to build a build of the protobuf dependencies. See https://github.com/rogerhu/android-studio-builder#step-by-step-guide-for-mac for instructions about how to get this plugin working in IntelliJ. 
+
+<img width="1562" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/5f1923ee-0725-46b5-baf2-4d17182ac24a">
 
 ### IntelliJ Gradle Plugin
 
