@@ -75,7 +75,7 @@ You'll want to install a copy of IntelliJ to be able to attach to Android Studio
 
 <img width="842" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/4b208c2e-989f-4d39-82ad-8af2cf3d7a07">
 
-If you see this notification warning, it means you need to use a newer IntelliJ version:
+If you see this notification warning, it means you may need to download a newer IntelliJ version:
 
 <img width="412" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/f2f7c358-b274-4198-9ee1-c8d40f5f8267">
 
