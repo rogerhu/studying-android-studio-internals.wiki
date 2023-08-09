@@ -18,7 +18,7 @@ Follow the Quickstart below to get started. Here are other topics that will be e
 
 # Quickstart
 
-The easiest way to get started is to use the open source versions of the Android plugin and IntelliJ Community Edition maintained by JetBrains. 
+The quickest way to get started is to use the open source versions of the Android plugin and IntelliJ Community Edition maintained by JetBrains. 
 
 ## Step 1: Grab the IntelliJ source code
 
@@ -65,17 +65,23 @@ Because Android Studio is a Java process, you can setup config options to be to 
 
 ## Step 3: Attach debugger to Android Studio
 
-You'll want to install a copy of IntelliJ to be able to attach to Android Studio.
+You'll want to install a copy of IntelliJ to be able to attach to Android Studio. You may need to upgrade to the latest IntelliJ version.
 
 1. Startup IntelliJ.
 
-2. Go to `Run` -> `Edit Configurations...`
+2. Load the `intellij-community` project.
 
-3. Click on the `+` icon and `Add New Configuration`. Select `Remote JVM Debug`.
+3. Make sure to set the SDK to the IntelliJ version used:
 
-4. Specify the port number that you specified earlier (e.g. `5006`).
+<img width="842" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/4b208c2e-989f-4d39-82ad-8af2cf3d7a07">
 
-5. Select the Run Configuration and Attach to the port!
+4. Go to `Run` -> `Edit Configurations...`
+
+5. Click on the `+` icon and `Add New Configuration`. Select `Remote JVM Debug`.
+
+6. Specify the port number that you specified earlier (e.g. `5006`).
+
+7. Select the Run Configuration and Attach to the port!
 
 ### Attaching to the Gradle Daemon
 
