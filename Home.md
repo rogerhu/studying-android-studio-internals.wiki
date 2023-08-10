@@ -61,7 +61,7 @@ Because Android Studio is a Java process, you can setup config options to be to 
 * If you want to wait for Gradle to start, set `suspend=y`. This may be useful in case you want to put breakpoints
   against the Gradle source code to see what's happening.
 
-3. Restart Android Studio!
+3. Quit and restart Android Studio to load the new `studio.vmoptions` set.
 
 ## Step 3: Attach debugger to Android Studio
 
