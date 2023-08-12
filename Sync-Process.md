@@ -1,3 +1,7 @@
+* Why the sync process is necessary
+* What is the sync process (mapping information from Gradle build system to IntelliJ data models - projects, modules, facets, content roots, dependencies, use of Gradle tooling API, facets)
+* Importing vs. syncing
+
 The sync process is how Gradle transfers its knowledge of the build system (e.g. build targets, dependencies, subprojects) that can be used by IntelliJ to create its own representation. Currently these models are created with Gradle's [Tooling API](https://docs.gradle.org/current/userguide/third_party_integration.html#embedding) and does not leverage configuration caching. Starting with the release of Android Studio's Electric Eel, a parallel model fetch was added to speed up the sync process.
 
-The core of this code change lives in [SyncActionRunner.kt](https://cs.android.com/android-studio/platform/tools/adt/idea/+/mirror-goog-studio-main:project-system-gradle-sync/src/com/android/tools/idea/gradle/project/sync/SyncActionRunner.kt;l=222-225?q=syncactionrunner). 
+The core of this code change lives in [SyncActionRunner.kt](https://cs.android.com/android-studio/platform/tools/adt/idea/+/mirror-goog-studio-main:project-system-gradle-sync/src/com/android/tools/idea/gradle/project/sync/SyncActionRunner.kt;l=222-225?q=syncactionrunner). Currently only Android modules can be fetched in parallel. 
