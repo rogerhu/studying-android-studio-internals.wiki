@@ -34,3 +34,5 @@ The core of this code change lives in [SyncActionRunner.kt](https://cs.android.c
 
 * https://android.googlesource.com/platform/tools/adt/idea/+/f423d004554d9202f9ed92a2085d854c453e7b97 -> `Split AndroidExtraModelProvider
 into two top level classes: a provider, a worker and a utility to run sync actions in parallel.`
+
+* https://android.googlesource.com/platform/tools/adt/idea/+/8afc1e64950c8e95a5ccb93b22c994c5b6dc10c0 - `Move injected sync code to -sync module. This change moves the code which is injected by Android Studio into the Gradle process to a standalone module so that it can target a different JDK/byte code level.`
