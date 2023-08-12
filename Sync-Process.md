@@ -23,3 +23,5 @@ The core of this code change lives in [SyncActionRunner.kt](https://cs.android.c
 * https://android.googlesource.com/platform/tools/adt/idea/+/caad4eedc5b2d57fab80fdcf235aa78e3e2a8f86 -> `Switch to IDEA sync if buildSrc module exists`
 
 * https://android.googlesource.com/platform/tools/adt/idea/+/48f7db223eed5176ad47cb87c771b1c31c01f831 -> `This change setup build script classpath properly in new sync`
+
+* https://android.googlesource.com/platform/tools/adt/idea/+/48f7db223eed5176ad47cb87c771b1c31c01f831/9dbc4031748df84487082759a68f546429398519 -> `Split IdeAndroidProject from gradle tooling model.`
