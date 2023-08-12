@@ -9,3 +9,5 @@ The core of this code change lives in [SyncActionRunner.kt](https://cs.android.c
 * Listening to PROJECT_SYSTEM_SYNC_TOPIC and using `ExternalSystemProgressNotificationManager.getInstance().addNotificationListener(gradleSystemListener);` - https://github.com/gradle/gradle-profiler/commit/23bbe61c2455e180d5c761b64e2f9f2516ea35a8
 
 * https://android.googlesource.com/platform/tools/adt/idea/+/107623b47b97536aecd67b86b82f99b8449b0657
+
+* https://android.googlesource.com/platform/tools/adt/idea/+/46125d8bc128093cc94fccdac05e21dae2a3aeb4 -> `With this CL, all Gradle models are serialized to disk when syncing a project using the "new sync" infrastructure. When reopening a project, the models from the cache will be used, instead of performing a full Gradle Sync.`
