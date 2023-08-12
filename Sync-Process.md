@@ -29,3 +29,5 @@ The core of this code change lives in [SyncActionRunner.kt](https://cs.android.c
 * https://android.googlesource.com/platform/tools/adt/idea/+/73a0bdad51ab59ba3c7d1012eed0200fea3c21b0 -> `This is to make it possible to restructure the process to be parallelizable with the new experimental Gradle API. This is both to allow introduction of v2 models and to make multi-threaded access to the model cache explicit when using the new experimental Gradle API for parallel sync.`
  
 * https://android.googlesource.com/platform/tools/adt/idea/+/223921711b79f38f1cd5ccd32d3cba859084a40c -> `Introduce ActionRunner to abstract execution of build actions and allow an implementation that build actions that request build models in parallel.`
+
+*  https://android.googlesource.com/platform/tools/adt/idea/+/259979e60a263243efcdc7d6750c2a4eb39abe1de -> `Prepare variant syncing for parallel sync. Parallel sync relies on ability to run multiple build actions in parallel. However to have multiple build actions to run we need to know which build variant to request for each module upfront and this is not possible without first syncing modules depending on it.`
