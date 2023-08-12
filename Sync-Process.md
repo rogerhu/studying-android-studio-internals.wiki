@@ -17,3 +17,5 @@ The core of this code change lives in [SyncActionRunner.kt](https://cs.android.c
 * https://android.googlesource.com/platform/tools/adt/idea/+/4d6f053a362d15a8c720f011d784a6bdce07b025 -> `Add Kapt support to new sync`
 
 * https://android.googlesource.com/platform/tools/adt/idea/+/20247d5c7087273fc08b05e4b21fae79458c5576 -> `Enable new sync for non-MPP Kotlin projects`
+
+* https://android.googlesource.com/platform/tools/adt/idea/+/63abed69879f4d7cd5dc7d78cddfeea30b571bd6 -> `Exclude build/ folder directly`
