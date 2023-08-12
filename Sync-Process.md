@@ -21,3 +21,5 @@ The core of this code change lives in [SyncActionRunner.kt](https://cs.android.c
 * https://android.googlesource.com/platform/tools/adt/idea/+/63abed69879f4d7cd5dc7d78cddfeea30b571bd6 -> `Exclude build/ folder directly`
 
 * https://android.googlesource.com/platform/tools/adt/idea/+/caad4eedc5b2d57fab80fdcf235aa78e3e2a8f86 -> `Switch to IDEA sync if buildSrc module exists`
+
+* https://android.googlesource.com/platform/tools/adt/idea/+/48f7db223eed5176ad47cb87c771b1c31c01f831 -> `This change setup build script classpath properly in new sync`
