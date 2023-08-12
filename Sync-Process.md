@@ -7,3 +7,5 @@ The sync process is how Gradle transfers its knowledge of the build system (e.g.
 The core of this code change lives in [SyncActionRunner.kt](https://cs.android.com/android-studio/platform/tools/adt/idea/+/mirror-goog-studio-main:project-system-gradle-sync/src/com/android/tools/idea/gradle/project/sync/SyncActionRunner.kt;l=222-225?q=syncactionrunner). Currently only Android modules can be fetched in parallel. 
 
 * Listening to PROJECT_SYSTEM_SYNC_TOPIC and using `ExternalSystemProgressNotificationManager.getInstance().addNotificationListener(gradleSystemListener);` - https://github.com/gradle/gradle-profiler/commit/23bbe61c2455e180d5c761b64e2f9f2516ea35a8
+
+* https://android.googlesource.com/platform/tools/adt/idea/+/107623b47b97536aecd67b86b82f99b8449b0657
