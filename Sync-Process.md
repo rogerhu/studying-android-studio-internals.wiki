@@ -13,3 +13,5 @@ The core of this code change lives in [SyncActionRunner.kt](https://cs.android.c
 * https://android.googlesource.com/platform/tools/adt/idea/+/46125d8bc128093cc94fccdac05e21dae2a3aeb4 -> `With this CL, all Gradle models are serialized to disk when syncing a project using the "new sync" infrastructure. When reopening a project, the models from the cache will be used, instead of performing a full Gradle Sync.`
 
 * https://android.googlesource.com/platform/tools/adt/idea/+/47cbf9a4c69a3334f8d2017deaf61ba852b71dbb -> `Implement basic Kotlin Support for new sync`
+
+* https://android.googlesource.com/platform/tools/adt/idea/+/4d6f053a362d15a8c720f011d784a6bdce07b025 -> `Add Kapt support to new sync`
