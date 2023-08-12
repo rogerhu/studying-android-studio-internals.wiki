@@ -30,4 +30,7 @@ The core of this code change lives in [SyncActionRunner.kt](https://cs.android.c
  
 * https://android.googlesource.com/platform/tools/adt/idea/+/223921711b79f38f1cd5ccd32d3cba859084a40c -> `Introduce ActionRunner to abstract execution of build actions and allow an implementation that build actions that request build models in parallel.`
 
-*  https://android.googlesource.com/platform/tools/adt/idea/+/259979e60a263243efcdc7d6750c2a4eb39abe1de -> `Prepare variant syncing for parallel sync. Parallel sync relies on ability to run multiple build actions in parallel. However to have multiple build actions to run we need to know which build variant to request for each module upfront and this is not possible without first syncing modules depending on it.`
+* https://android.googlesource.com/platform/tools/adt/idea/+/259979e60a263243efcdc7d6750c2a4eb39abe1de -> `Prepare variant syncing for parallel sync. Parallel sync relies on ability to run multiple build actions in parallel. However to have multiple build actions to run we need to know which build variant to request for each module upfront and this is not possible without first syncing modules depending on it.`
+
+* https://android.googlesource.com/platform/tools/adt/idea/+/f423d004554d9202f9ed92a2085d854c453e7b97 -> `Split AndroidExtraModelProvider
+into two top level classes: a provider, a worker and a utility to run sync actions in parallel.`
