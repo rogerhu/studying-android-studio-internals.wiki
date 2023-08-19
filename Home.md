@@ -53,11 +53,11 @@ Because Android Studio is a Java process, you can setup config options to be to 
 
 2. Add the following to the end of the `studio.vmoptions` file:
 
+<img width="1725" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/a1fc27a2-dfb6-4fb3-b815-1d607b390c7e">
+
 ```java
 -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5006
 ```
-
-<img width="1725" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/a1fc27a2-dfb6-4fb3-b815-1d607b390c7e">
 
 * Note the 5006 address can be any value. Because Gradle uses 5005 by default, we choose 5006 to avoid conflicts.
 * If you want to wait for Gradle to start, set `suspend=y`. This may be useful in case you want to put breakpoints
