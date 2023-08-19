@@ -105,6 +105,12 @@ You can also download the Android plugin maintained by Google, which is a separa
 
 <img width="1562" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/5f1923ee-0725-46b5-baf2-4d17182ac24a">
 
+Attaching sources to the IntelliJ requires download the corresponding Android Studio. For instance, for Giraffe, we can download the .ZIP file:
+
+https://github.com/JetBrains/intellij-community/releases/tag/idea%2F223.8836.35
+
+And then use the `attach sources` to use the files.
+
 ### IntelliJ Gradle Plugin
 
 If you want to test different Android Studio versions, the best way to do it is to use the Intellij Gradle Plugin.
