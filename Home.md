@@ -83,6 +83,8 @@ You'll want to install a copy of IntelliJ to be able to attach to Android Studio
 
 6. Specify the port number that you specified earlier (e.g. `5006`).
 
+<img width="1032" alt="image" src="https://github.com/rogerhu/studying-android-studio-internals/assets/326857/0798469c-451d-4370-922a-240b9c88ef34">
+
 7. Select the Run Configuration and Attach to the port!
 
 ### Attaching to the Gradle Daemon
