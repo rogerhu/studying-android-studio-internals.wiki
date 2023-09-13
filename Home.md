@@ -1,20 +1,8 @@
 # Intro
 
-Curious about the IntelliJ IDE works? Here's a guide to help you better understand the IDE internals. You can attach breakpoints to sift through the
-complex interaction between code written by Google, JetBrains, and Gradle.
-
-Thanks to [Pablo Baxter](https://github.com/pablobaxter) for figuring this part out.
+Curious about the IntelliJ IDE works? We wrote this guide to help you better understand the IDE internals and enable you to ask more insightful questions especially when filing bug reports. 
 
 Follow the Quickstart below to get started. Here are other topics that will be explored:
-
-* History
-* JetBrains Runtime (https://github.com/JetBrains/JetBrainsRuntime)
-* [Sync Process](https://github.com/rogerhu/studying-android-studio-internals/wiki/Sync-Process)
-   * Overview
-   * How to measure
-* How Unit tests are configured
-* Writing IntelliJ plugins
-* Kotlin frontend compiler
 
 # Quickstart
 
