@@ -1,10 +1,27 @@
+The sync process is used to transfer knowledge of your build configurations (e.g. build targets, dependencies, subprojects) in a way that can be used by IntelliJ. Currently these models are transferred with Gradle's [Tooling API](https://docs.gradle.org/current/userguide/third_party_integration.html#embedding) and does not take advantage configuration caching. The sync process is quite complex and relies a lot on different approaches (e.g. dynamic loading of model builder classes) to provide this information.
+
+We can observe how the sync process works by reviewing the IDE logs and noticing how the Gradle Tooling API being invoked with an `ijinit.gradle` script:
+
+```
+2023-09-11 08:33:35,293 [  31980]   INFO - #o.j.p.g.s.e.GradleExecutionHelper - Passing command-line args to Gradle Tooling API: 
+--init-script /private/var/folders/1v/v3_87mt519v6gvh3yl0vyr480000gn/T/ijmapper.gradle -Didea.sync.active=true -Didea.resolveSourceSetDependencies=true 
+-Porg.gradle.kotlin.dsl.provider.cid=23919243869208 --init-script /private/var/folders/1v/v3_87mt519v6gvh3yl0vyr480000gn/T/sync.studio.tooling.gradle 
+-Djava.awt.headless=true --continue --stacktrace -Pandroid.injected.build.model.only=true -Pandroid.injected.build.model.only.advanced=true 
+-Pandroid.injected.invoked.from.ide=true -Pandroid.injected.build.model.only.versioned=3 
+-Pandroid.injected.build.model.disable.src.download=true -Pidea.gradle.do.not.build.tasks=true 
+-Dorg.gradle.internal.GradleProjectBuilderOptions=omit_all_tasks -Pkotlin.mpp.enableIntransitiveMetadataConfiguration=true 
+--init-script /private/var/folders/1v/v3_87mt519v6gvh3yl0vyr480000gn/T/ijinit.gradle
+```
+
+This script loads the [ExtraModelBuilder](https://github.com/JetBrains/intellij-community/blob/53f8ee629ca0aafcf661b6f88c8fbf63d2b7b232/plugins/gradle/tooling-extension-impl/src/com/intellij/gradle/toolingExtension/impl/modelBuilder/ExtraModelBuilder.java#L53-L54), which in turn tries to find classes that extend `ExtraModelBuilder` or `ModelBuilderService`.
+
+The core of this code change lives in [SyncActionRunner.kt](https://cs.android.com/android-studio/platform/tools/adt/idea/+/mirror-goog-studio-main:project-system-gradle-sync/src/com/android/tools/idea/gradle/project/sync/SyncActionRunner.kt;l=222-225?q=syncactionrunner). Currently only Android modules can be fetched in parallel. 
+
 * Why the sync process is necessary
 * What is the sync process (mapping information from Gradle build system to IntelliJ data models - projects, modules, facets, content roots, dependencies, use of Gradle tooling API, facets)
 * Importing vs. syncing
 
-The sync process is how Gradle transfers its knowledge of the build system (e.g. build targets, dependencies, subprojects) that can be used by IntelliJ to create its own representation. Currently these models are created with Gradle's [Tooling API](https://docs.gradle.org/current/userguide/third_party_integration.html#embedding) and does not leverage configuration caching. Starting with the release of Android Studio's Electric Eel, a parallel model fetch was added to speed up the sync process.
 
-The core of this code change lives in [SyncActionRunner.kt](https://cs.android.com/android-studio/platform/tools/adt/idea/+/mirror-goog-studio-main:project-system-gradle-sync/src/com/android/tools/idea/gradle/project/sync/SyncActionRunner.kt;l=222-225?q=syncactionrunner). Currently only Android modules can be fetched in parallel. 
 
 * Listening to PROJECT_SYSTEM_SYNC_TOPIC and using `ExternalSystemProgressNotificationManager.getInstance().addNotificationListener(gradleSystemListener);` - https://github.com/gradle/gradle-profiler/commit/23bbe61c2455e180d5c761b64e2f9f2516ea35a8
 
